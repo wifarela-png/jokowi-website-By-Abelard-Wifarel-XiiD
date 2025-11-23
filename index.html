@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joko Widodo (Jokowi): Pembangunan Infrastruktur dan Digitalisasi Pemerintahan</title>
+
+    <!-- Font Lora -->
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Lora', serif;
+            margin: 20px;
+            background: #0a0f1e;
+            color: #e0e7ff;
+        }
+
+        header {
+            text-align: center;
+            background: linear-gradient(135deg, #001a33, #003366);
+            color: #66ccff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 0 18px #00aaff;
+            position: relative;
+        }
+
+        .creator {
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            font-weight: bold;
+            font-size: 14px;
+            color: #88d2ff;
+        }
+
+        button {
+            margin: 10px 5px;
+            padding: 12px 20px;
+            background: #002b48;
+            color: #66ccff;
+            font-weight: 600;
+            border: 2px solid #00aaff;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.2s;
+            box-shadow: 0px 0px 10px #0077cc;
+        }
+
+        button:hover {
+            background: #004d7a;
+            box-shadow: 0px 0px 15px #00ccff;
+        }
+
+        #content {
+            margin-top: 25px;
+            padding: 22px;
+            background: #0d1a2d;
+            border-radius: 12px;
+            box-shadow: 0px 0px 15px #003b63;
+            color: #e0ecff;
+        }
+
+        .biodata-container {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+        }
+
+        .biodata-container img {
+            width: 260px;
+            border-radius: 10px;
+            border: 3px solid #00aaff;
+            box-shadow: 0px 0px 12px #0099ff;
+        }
+
+        .submenu {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        .submenu button {
+            box-shadow: 0px 0px 10px #0077cc;
+        }
+
+        .peta-img {
+            width: 75%;
+            display: block;
+            margin: auto;
+            border-radius: 10px;
+            border: 3px solid #00aaff;
+            box-shadow: 0px 0px 15px #0099ff;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="creator">Dibuat oleh Abelard Wifarel XIID</div>
+    <h1>Joko Widodo (Jokowi): Pembangunan Infrastruktur dan Digitalisasi Pemerintahan</h1>
+</header>
+
+<!-- Tombol utama -->
+<button onclick="showBiodata()">Biodata Jokowi</button>
+<button onclick="showPetaKonsep()">PETA KONSEP</button>
+<button onclick="toggleReformMenu()">Tantangan Reformasi</button>
+
+<!-- Submenu -->
+<div id="submenu" class="submenu" style="display:none;">
+    <button onclick="showKorupsi()">Korupsi Masih Terjadi</button>
+    <button onclick="showKesenjangan()">Kesenjangan Sosial dan Ekonomi</button>
+    <button onclick="showPolitik()">Politik Uang dan Intoleransi</button>
+    <button onclick="showHukum()">Penegakan Hukum yang Belum Maksimal</button>
+</div>
+
+<div id="content"></div>
+
+<script>
+function showBiodata() {
+    document.getElementById("content").innerHTML = `
+    <div class="biodata-container">
+        <div style="flex:1;">
+            <h2>Biodata Jokowi</h2>
+
+            <p>Joko Widodo adalah Presiden Republik Indonesia ke-7 yang menjabat dari tahun 2014 hingga 2024. Ia lahir di Surakarta pada 21 Juni 1961 dan dikenal sebagai pemimpin yang sederhana, merakyat, serta dekat dengan masyarakat.</p>
+
+            <p>Sebelum menjadi presiden, Jokowi adalah seorang pengusaha mebel, lalu menjabat sebagai Wali Kota Surakarta, Gubernur DKI Jakarta, dan akhirnya presiden. Selama memimpin, ia fokus pada pembangunan infrastruktur, seperti jalan tol, pelabuhan, bandara, serta mendorong digitalisasi layanan pemerintah dan transformasi ekonomi melalui hilirisasi.</p>
+
+            <p>Gaya kepemimpinannya yang sederhana, blusukan, dan komunikatif membuatnya menjadi salah satu figur politik paling populer di Indonesia.</p>
+        </div>
+
+        <img src="44e73f17-c777-40f4-8fac-a2517ff101ae.png" alt="Jokowi">
+    </div>`;
+}
+
+function showPetaKonsep() {
+    document.getElementById("content").innerHTML = `
+        <h2>Peta Konsep</h2>
+        <img src="Purple Creative Concept Map Chart (1).png" class="peta-img">
+    `;
+}
+
+function toggleReformMenu() {
+    let submenu = document.getElementById("submenu");
+    submenu.style.display = submenu.style.display === "none" ? "block" : "none";
+}
+
+function showKorupsi() {
+    document.getElementById("content").innerHTML = `
+    <h2>Korupsi Masih Terjadi</h2>
+
+    <img src="24b61f05-9cd7-4fcc-bfbb-e025b9e1df6a.png" alt="Korupsi" style="width:300px; display:block; margin:auto; border-radius:10px; margin-bottom:15px; border:3px solid #00aaff; box-shadow:0px 0px 12px #0099ff;">
+
+    <p>Meskipun Indonesia sudah memasuki era reformasi dan memiliki lembaga pemberantasan korupsi seperti KPK, korupsi tetap menjadi masalah besar selama masa pemerintahan Jokowi. Banyak kasus korupsi masih muncul di level pusat maupun daerah, mulai dari pejabat kementerian, kepala daerah, hingga anggota DPR.</p>
+
+    <p>Korupsi yang masih berlangsung ini menjadi tantangan besar bagi Jokowi karena:</p>
+
+    <ul>
+        <li>Sistem pengawasan belum sepenuhnya kuat</li>
+        <li>Praktik suap dan gratifikasi masih terjadi</li>
+        <li>Dampak besar terhadap pembangunan</li>
+    </ul>
+
+    <p>Untuk menghadapi ini, Jokowi mendorong digitalisasi anggaran, transparansi layanan publik, dan reformasi birokrasi, meskipun hasilnya masih menghadapi banyak tantangan.</p>`;
+}
+
+function showKesenjangan() {
+    document.getElementById("content").innerHTML = `
+    <h2>Kesenjangan Sosial dan Ekonomi</h2>
+
+    <p>Selama masa pemerintahan Jokowi, kesenjangan sosial dan ekonomi masih menjadi masalah serius. Meskipun pembangunan terus berjalan, perbedaan antara masyarakat kaya dan miskin masih cukup besar. Hal ini terlihat dari akses terhadap pendidikan, layanan kesehatan, kesempatan kerja, dan kualitas hidup yang belum merata.</p>
+
+    <p>Selain itu, pembangunan di Indonesia juga belum sepenuhnya seimbang. Pulau Jawa masih menjadi pusat ekonomi terbesar, sementara wilayah luar Jawa seperti Sumatra, Kalimantan, Nusa Tenggara, dan Papua sering tertinggal dalam fasilitas dan peluang ekonomi.</p>
+
+    <p>Tantangan bagi Jokowi adalah bagaimana:</p>
+
+    <ul>
+        <li>Meningkatkan pemerataan pembangunan di seluruh daerah.</li>
+        <li>Mengurangi gap pendapatan antara kelompok kaya dan miskin.</li>
+        <li>Memperluas bantuan sosial, menciptakan lapangan kerja, dan membangun infrastruktur agar pertumbuhan ekonomi dapat dinikmati seluruh masyarakat.</li>
+    </ul>
+
+    <p>Program seperti pembangunan desa, bansos, dan proyek infrastruktur menjadi upaya untuk mengurangi kesenjangan ini, meskipun hasilnya belum sepenuhnya merata.</p>`;
+}
+
+function showPolitik() {
+    document.getElementById("content").innerHTML = `
+    <h2>Politik Uang dan Intoleransi</h2>
+
+    <h3>1. Politik Uang</h3>
+
+    <p>Politik uang masih sering muncul dalam proses pemilu, baik di tingkat daerah maupun nasional. Praktik ini mencakup:</p>
+
+    <ul>
+        <li>Pembagian uang atau barang untuk memengaruhi pilihan pemilih.</li>
+        <li>Penyalahgunaan jabatan atau anggaran untuk kepentingan politik.</li>
+    </ul>
+
+    <p>Masalah ini merusak demokrasi karena membuat pemimpin terpilih bukan berdasarkan kualitas, tetapi karena membeli suara. Bagi pemerintahan Jokowi, ini menjadi tantangan untuk memperkuat pendidikan politik masyarakat dan meningkatkan penegakan hukum terhadap pelanggaran pemilu.</p>
+
+    <h3>2. Intoleransi dan Politik Identitas</h3>
+
+    <p>Pada masa Jokowi, Indonesia mengalami meningkatnya polarisasi dan isu SARA, terutama pada pemilu 2014 dan 2019. Hal ini tampak melalui:</p>
+
+    <ul>
+        <li>Penggunaan agama atau identitas etnis untuk menyerang lawan politik.</li>
+        <li>Penyebaran hoaks dan ujaran kebencian di media sosial.</li>
+        <li>Munculnya kelompok-kelompok yang mudah terprovokasi isu intoleransi.</li>
+    </ul>
+
+    <p>Intoleransi dapat mengancam persatuan nasional dan stabilitas sosial. Oleh karena itu, Jokowi menghadapi tantangan besar untuk:
+    <br>- Menguatkan moderasi beragama,
+    <br>- Menangani penyebaran hoaks,
+    <br>- Serta menjaga harmoni dan persatuan masyarakat.</p>`;
+}
+
+function showHukum() {
+    document.getElementById("content").innerHTML = `
+    <h2>Penegakan Hukum yang Belum Maksimal</h2>
+
+    <p>Selama masa pemerintahan Jokowi, penegakan hukum masih menjadi tantangan besar. Meski pemerintah berusaha memperbaiki sistem hukum dan meningkatkan transparansi, praktik hukum yang tidak konsisten masih ditemukan, terutama dalam kasus korupsi, mafia hukum, dan pelanggaran HAM.</p>
+
+    <p>Beberapa masalah yang muncul antara lain:</p>
+
+    <ul>
+        <li>Hukum sering dirasa belum adil dan masih ada anggapan bahwa proses hukum bisa dipengaruhi kekuasaan atau uang.</li>
+        <li>Kinerja aparat penegak hukum seperti polisi, jaksa, dan pengadilan masih perlu diperbaiki, terutama dalam hal transparansi dan profesionalitas.</li>
+        <li>Kasus-kasus besar terkadang berjalan lambat atau tidak tuntas sepenuhnya.</li>
+    </ul>
+
+    <p>Tantangan bagi Jokowi adalah memperkuat lembaga hukum, mendorong reformasi kepolisian dan peradilan, serta memastikan bahwa hukum ditegakkan secara adil tanpa pandang bulu.</p>`;
+}
+</script>
+
+</body>
+</html>
